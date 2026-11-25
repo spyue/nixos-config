@@ -28,6 +28,12 @@
   #tailscale
   services.tailscale.enable = true;
 
+  #deadlock mod manager
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+  };
+
   #system wide nvim (sudo)
   programs.neovim = {
     enable = true;
