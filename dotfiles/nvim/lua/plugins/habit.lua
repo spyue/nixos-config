@@ -3,7 +3,15 @@ return {
     "spyue/habit.nvim",
     dev = true,
     opts = {
-      tasks = { "Study (2 hours)", "Study French (30 mins)", "Work on Project" },
+      tasks = {
+        "Read",
+        "Workout",
+        "Study (school)",
+        "Study (french)",
+        "Study (projects)",
+        "Study (personal)",
+        "Job aps",
+      },
     },
   },
 }

@@ -23,6 +23,9 @@
       mss
       pillow
       pytesseract
+      ase
+      scipy
+      torch
     ])) 
 
     #game dev
