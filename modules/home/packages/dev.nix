@@ -31,5 +31,13 @@
     #game dev
     godot-mono
     dotnet-sdk_8
+
+    #rustlings
+    cargo
+    rustc
+    clippy
+    rustfmt
+    rust-analyzer
+    rustlings
   ];
 }
