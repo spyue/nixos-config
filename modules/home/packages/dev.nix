@@ -33,11 +33,7 @@
     dotnet-sdk_8
 
     #rustlings
-    cargo
-    rustc
-    clippy
-    rustfmt
-    rust-analyzer
     rustlings
+    rustup
   ];
 }
