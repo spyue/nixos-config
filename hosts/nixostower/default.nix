@@ -38,7 +38,7 @@
   };
 
   #tower specific packages
-  home-manager.users.spyue = {pkgs, ...}: {
+  home-manager.users.spyue = {pkgs, pkgs-unstable, ...}: {
     imports = [../../modules/home];
 
     xdg.desktopEntries.grimoire = {
@@ -52,7 +52,7 @@
     home.packages = with pkgs; [
       (btop.override { rocmSupport = true; })
 
-      vesktop 
+      pkgs-unstable.vesktop 
       prismlauncher
       deadlock-mod-manager
       kdePackages.kdenlive
