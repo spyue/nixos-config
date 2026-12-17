@@ -207,6 +207,13 @@ hl.animation({ leaf = "zoomFactor", enabled = true, speed = 7, bezier = "quick" 
 --     border_size = 0,
 --     rounding    = 0,
 -- })
+hl.window_rule({
+	name = "guitarix-float",
+	match = { class = "guitarix" },
+	float = true,
+	size = { "(monitor_w*0.4)", "(monitor_h*0.8)" },
+	center = true,
+})
 
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
 hl.config({
