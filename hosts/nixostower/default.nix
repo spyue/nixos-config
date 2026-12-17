@@ -24,6 +24,10 @@
     enable32Bit = true;
   };
 
+  #jacks for guitar/audiointerface
+  services.pipewire.jack.enable = true;
+  security.rtkit.enable = true;
+
   #OBS setup
   programs.obs-studio = {
     enable = true;

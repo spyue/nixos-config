@@ -11,6 +11,10 @@
       rebuild = "sudo nixos-rebuild switch --flake ~/nixos-config/";
       #pull newest packages and rebuild (updates current machine)
       update = "nix flake update --flake ~/nixos-config && sudo nixos-rebuild switch --flake ~/nixos-config/";
+      
+      #rust
+      rl = "cd ~/Projects/rustlings && rustlings";
+      rustman = "rustup doc --book";
 
     #audio commands
       #mutes system

@@ -13,5 +13,7 @@
   #music
     ffmpeg
     yt-dlp
+    guitarix
+    qpwgraph
   ];
 }
