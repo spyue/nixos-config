@@ -41,6 +41,14 @@
   home-manager.users.spyue = {pkgs, ...}: {
     imports = [../../modules/home];
 
+    xdg.desktopEntries.grimoire = {
+      name = "Grimoire";
+      comment = "Deadlock mod manager";
+      exec = "/home/spyue/Apps/grimoire/Grimoire.AppImage";
+      terminal = false;
+      categories = [ "Game" ];
+    };
+
     home.packages = with pkgs; [
       (btop.override { rocmSupport = true; })
 
