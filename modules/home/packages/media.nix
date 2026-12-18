@@ -15,5 +15,6 @@
     yt-dlp
     guitarix
     qpwgraph
+    alsa-scarlett-gui
   ];
 }
