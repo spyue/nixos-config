@@ -49,6 +49,16 @@
       categories = [ "Game" ];
     };
 
+    xdg.desktopEntries.guitarix = {
+      name = "Guitarix";
+      comment = "Virtual guitar amplifier";
+      exec = "${pkgs.pipewire.jack}/bin/pw-jack guitarix";
+      terminal = false;
+      categories = [ "Audio" ];
+    };
+
+    home.shellAliases.guitarix = "${pkgs.pipewire.jack}/bin/pw-jack guitarix";
+
     home.packages = with pkgs; [
       (btop.override { rocmSupport = true; })
 
