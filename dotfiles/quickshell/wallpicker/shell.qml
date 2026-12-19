@@ -23,7 +23,7 @@ ShellRoot {
   // ---------- Opening and closing ----------
   IpcHandler {
     target: "picker"
-    function toggle(): void { root.open = !root.open }
+    function toggle(): void { root.open = !root.open; console.log("picker open:", root.open) }
   }
 
   // ---------- The wallpapers ----------
@@ -32,6 +32,8 @@ ShellRoot {
     folder: "file://" + root.wallDir
     nameFilters: ["*.png", "*.jpg", "*.jpeg", "*.webp"]
     showDirs: false
+    onCountChanged: console.log("wallpapers found: " , count)
+    onStatusChanged: console.log("folder status", status)
   }
 
   // ---------- Applying a wallpaper (Enter) ----------
@@ -142,6 +144,7 @@ ShellRoot {
       height: 340
       model: wallpapers
       focus: true
+      onCountChanged: console.log("belt count:", count)
 
       // How many wallpapers are on screen at once; more = more overlap
       pathItemCount: Math.min(7, wallpapers.count)
@@ -194,6 +197,7 @@ ShellRoot {
         required property url fileUrl
         width: 480
         height: 300
+        Component.onCompleted: console.log("card created:", filePath)
 
         z: PathView.itemZ
         scale: PathView.itemScale
